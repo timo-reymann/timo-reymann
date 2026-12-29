@@ -1,4 +1,5 @@
 # Hi there, I`m [Timo!](https://timo-reymann.de) 👋
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 ![](https://komarev.com/ghpvc/?username=timo-reymann&color=orange)
 
 Techie by heart. Full-Stack Web Development, Software Architecture, DevEx and DevOps.
